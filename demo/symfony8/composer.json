@@ -8,26 +8,26 @@
         "nowo-tech/form-kit-bundle": "^2.23",
         "nowo-tech/redsys-php": "@dev",
         "nowo-tech/ui-kit-bundle": "^2.60",
-        "symfony/asset": "^8.0",
-        "symfony/console": "^8.0",
-        "symfony/dotenv": "^8.0",
+        "symfony/asset": "^8.2",
+        "symfony/console": "^8.2",
+        "symfony/dotenv": "^8.2",
         "symfony/flex": "^2.0",
-        "symfony/form": "8.1.*",
-        "symfony/framework-bundle": "^8.0",
-        "symfony/http-foundation": "^8.0",
-        "symfony/runtime": "^8.0",
-        "symfony/translation": "^8.0",
-        "symfony/twig-bundle": "^8.0",
-        "symfony/validator": "^8.0",
-        "symfony/yaml": "^8.0",
+        "symfony/form": "8.2.*",
+        "symfony/framework-bundle": "^8.2",
+        "symfony/http-foundation": "^8.2",
+        "symfony/runtime": "^8.2",
+        "symfony/translation": "^8.2",
+        "symfony/twig-bundle": "^8.2",
+        "symfony/validator": "^8.2",
+        "symfony/yaml": "^8.2",
         "twig/extra-bundle": "^3.12"
     },
     "require-dev": {
         "nowo-tech/hot-reload-bundle": "^1.4",
         "nowo-tech/twig-inspector-bundle": "*",
-        "symfony/debug-bundle": "^8.0",
-        "symfony/var-dumper": "^8.0",
-        "symfony/web-profiler-bundle": "^8.0"
+        "symfony/debug-bundle": "^8.2",
+        "symfony/var-dumper": "^8.2",
+        "symfony/web-profiler-bundle": "^8.2"
     },
     "config": {
         "allow-plugins": {
@@ -59,7 +59,7 @@
     "extra": {
         "symfony": {
             "allow-contrib": false,
-            "require": "8.1.*"
+            "require": "8.2.*"
         }
     },
     "repositories": [
