@@ -3,6 +3,7 @@
 ## Table of contents
 
 - [Unreleased](#unreleased)
+- [To 1.4.3](#to-143)
 - [To 1.4.2](#to-142)
 - [To 1.4.0](#to-140)
   - [To 1.4.0](#to-140-1)
@@ -21,6 +22,14 @@
 - [To 1.0.0 (clean-room)](#to-100-clean-room)
 
 ## Unreleased
+
+## To 1.4.3
+
+From **1.4.2**:
+
+```bash
+composer update nowo-tech/redsys-php
+```
 
 ## To 1.4.2
 
