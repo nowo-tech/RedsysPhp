@@ -16,7 +16,7 @@ PHPUnit Clover gate: **100% Lines** on `src/` (REQ-TEST-003).
 
 `.scripts/php-coverage-percent.sh` fails the build when PHPUnit **Lines** coverage is below **100%** (REQ-TEST-003).
 
-Current measured Lines coverage: **100%** (387/387 lines).
+Current measured Lines coverage: **100%** (392/392 lines).
 
 ## Justified ignores
 
