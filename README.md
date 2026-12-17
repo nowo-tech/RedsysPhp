@@ -72,7 +72,6 @@ make setup-hooks
 - [Installation](docs/INSTALLATION.md)
 - [Configuration](docs/CONFIGURATION.md)
 - [Usage](docs/USAGE.md)
-- [Architecture: ports, extension points, Symfony and DDD hosts](docs/ARCHITECTURE.md)
 - [Contributing](docs/CONTRIBUTING.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Changelog](docs/CHANGELOG.md)
@@ -93,6 +92,7 @@ The Symfony 8 demo (`demo/symfony8`, UiKit shell + FormKit payment form, Franken
 
 ### Additional documentation
 
+- [Architecture: ports, extension points, Symfony and DDD hosts](docs/ARCHITECTURE.md)
 - [Sandbox: test credentials and cards](docs/SANDBOX.md)
 - [PSR evaluation (REQ-CS-007)](docs/PSR.md)
 - [Coverage](docs/COVERAGE.md)
@@ -109,7 +109,7 @@ composer test
 composer test-coverage
 ```
 
-PHP: **100%** lines (387/387; Clover gate **100%**, see [docs/COVERAGE.md](docs/COVERAGE.md)). TS/JS: N/A. Python: N/A.
+PHP: **100%** lines (392/392; Clover gate **100%**, see [docs/COVERAGE.md](docs/COVERAGE.md)). TS/JS: N/A. Python: N/A.
 
 ```sh
 make qa
