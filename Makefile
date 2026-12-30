@@ -75,7 +75,7 @@ test: ensure-up
 	$(COMPOSE) exec php $(COMPOSER_BIN) test
 
 test-coverage: ensure-up
-	$(COMPOSE) exec php $(COMPOSER_BIN) test-coverage | tee coverage-php.txt
+	bash -o pipefail -c '$(COMPOSE) exec php $(COMPOSER_BIN) test-coverage | tee coverage-php.txt'
 	sh ./.scripts/php-coverage-percent.sh coverage-php.txt
 
 cs-check: ensure-up
